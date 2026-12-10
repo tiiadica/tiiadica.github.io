@@ -1,10 +1,6 @@
 {
   "videos": [
     {
-      "id": "VmZedJB5_68",
-      "title": "Mid-Season Review | Current Thoughts Podcast Ep. 1"
-    },
-    {
       "id": "6j1aR9MFuFY",
       "title": "Could DiBernardo's Return Save Chris's Job? | Current Thoughts Podcast Ep. 2"
     },
@@ -59,6 +55,10 @@
     {
       "id": "rtXob-EKg-g",
       "title": "Did A Ring Save The KC Current From A Max Exodus? | Current Thoughts Ep. 15"
+    },
+    {
+      "id": "d11eaHvqx54",
+      "title": "KC CURRENT END-OF-SEASON AWARDS! | The Fammys"
     }
   ]
 }
