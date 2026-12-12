@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Opinion
+title: News
 permalink: /categories/news/
 ---
 
