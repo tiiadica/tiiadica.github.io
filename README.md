@@ -1,1 +1,1 @@
-# The Royal Family - Kansas City Sports Website
+# The Royal Family KC - Kansas City Sports Publication
